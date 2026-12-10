@@ -1633,7 +1633,7 @@ function computeStats(){
       if(city && city.trim()) cities.add(k);
       if(city && city.trim() && parseDay(r.entry).getFullYear() === thisYear) yearCities.add(k);
     });
-    crossings += 1;
+    if(r.exit) crossings += 1;
     totalMs += recordMs(r);
     longest = Math.max(longest, recordMs(r));
     if(r.exit) closed++; else ongoing++;
